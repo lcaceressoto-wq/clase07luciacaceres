@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+
+header {
+    border: 1px solid black
+}
+
+
+h1 {
+    border: 3px dotted red;
+}
+
+
+h2 {
+    border: 3px dotted red;
+}
+
+
+section {
+    border: 5px dashed blue;
+    padding: 10px;
+}
+
+
+article {
+    margin: 30px;
+    padding: 10px;
+}
+
+
+section {
+    margin: 30px;
+}
+
+
+body {
+    padding: 20px;
+}
